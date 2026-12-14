@@ -117,7 +117,7 @@ var json_liste2_1 = {
         },
         {
           "type":"Feature",
-          "properties":{"nom_standard":"Abbenans","reg_nom":"Bourgogne-Franche-Comté","dep_nom":"Doubs","epci_nom":"CC des Deux Vallées Vertes","test":"bonjour c'est seb","latitude_mairie":47.5,"longitude_mairie":6.45},
+          "properties":{"nom_standard":"Abbenans","reg_nom":"Bourgogne-Franche-Comté","dep_nom":"Doubs","epci_nom":"CC des Deux Vallées Vertes","latitude_mairie":47.5,"longitude_mairie":6.45},
           "geometry":{"type":"Point","coordinates":[6.45,47.5]}
         }
       ]
@@ -136,7 +136,7 @@ var lyr_fond_0 = new ol.layer.Vector({
                 declutter: false,
                 source:jsonSource_fond_0,
                 style: style_fond_0,
-                popuplayertitle: 'fond',
+                popuplayertitle: 'Carte monde',
                 interactive: true,
                 title: '<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://w3.org"><rect x="0.5" y="0.5" width="15" height="15" fill="#bebebe" stroke="#616161" stroke-width="1"/></svg> fond'
             });
@@ -171,19 +171,20 @@ var lyr_liste1_2 = new ol.layer.Vector({
                 title: '<svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://w3.org"><circle cx="6" cy="6" r="5.5" fill="#f3a6b2" stroke="#232323" stroke-width="1"/></svg> liste 1'
             });
 
-lyr_fond_0.setVisible(true);lyr_liste2_1.setVisible(true);lyr_liste1_2.setVisible(true);
+lyr_fond_0.setVisible(true);
+lyr_liste2_1.setVisible(true);
+lyr_liste1_2.setVisible(true);
+
 var layersList = [lyr_fond_0,lyr_liste2_1,lyr_liste1_2];
-lyr_fond_0.set('fieldAliases', {'fid': 'fid', 'ADMIN': 'ADMIN', 'NAME_FR': 'NAME_FR', 'ADM0_A3': 'ADM0_A3', });
+lyr_fond_0.set('fieldAliases', {'fid': 'fid', 'ADMIN': 'ADMIN', 'NAME_FR': 'Pays : ', 'ADM0_A3': 'ADM0_A3', });
 lyr_liste2_1.set('fieldAliases', {'nom_standard': 'nom_standard', 'reg_nom': 'reg_nom', 'dep_nom': 'dep_nom', 'epci_nom': 'epci_nom', 'latitude_mairie': 'latitude_mairie', 'longitude_mairie': 'longitude_mairie', });
 lyr_liste1_2.set('fieldAliases', {'nom_standard': 'nom_standard', 'reg_nom': 'reg_nom', 'dep_nom': 'dep_nom', 'epci_nom': 'epci_nom', 'latitude_mairie': 'latitude_mairie', 'longitude_mairie': 'longitude_mairie', });
 lyr_fond_0.set('fieldImages', {'fid': 'TextEdit', 'ADMIN': 'TextEdit', 'NAME_FR': 'TextEdit', 'ADM0_A3': 'TextEdit', });
 lyr_liste2_1.set('fieldImages', {'nom_standard': 'TextEdit', 'reg_nom': 'TextEdit', 'dep_nom': 'TextEdit', 'epci_nom': 'TextEdit', 'latitude_mairie': 'TextEdit', 'longitude_mairie': 'TextEdit', });
 lyr_liste1_2.set('fieldImages', {'nom_standard': 'TextEdit', 'reg_nom': 'TextEdit', 'dep_nom': 'TextEdit', 'epci_nom': 'TextEdit', 'latitude_mairie': 'TextEdit', 'longitude_mairie': 'TextEdit', });
-lyr_fond_0.set('fieldLabels', {'fid': 'inline label - always visible', 'ADMIN': 'no label', 'NAME_FR': 'no label', 'ADM0_A3': 'no label', });
-lyr_liste2_1.set('fieldLabels', {'nom_standard': 'inline label - always visible', 'reg_nom': 'no label', 'dep_nom': 'no label', 'epci_nom': 'no label', 'latitude_mairie': 'no label', 'longitude_mairie': 'no label', });
-lyr_liste1_2.set('fieldLabels', {'nom_standard': 'inline label - always visible', 'reg_nom': 'no label', 'dep_nom': 'no label', 'epci_nom': 'no label', 'latitude_mairie': 'no label', 'longitude_mairie': 'no label', });
+lyr_fond_0.set('fieldLabels', {'fid': 'hidden field', 'ADMIN': 'hidden field', 'NAME_FR': 'header label - always visible', 'ADM0_A3': 'hidden field', });
+lyr_liste2_1.set('fieldLabels', {'nom_standard': 'inline label - always visible', 'reg_nom': 'no label', 'dep_nom': 'no label', 'epci_nom': 'no label', 'latitude_mairie': 'hidden field', 'longitude_mairie': 'hidden field', });
+lyr_liste1_2.set('fieldLabels', {'nom_standard': 'inline label - always visible', 'reg_nom': 'no label', 'dep_nom': 'no label', 'epci_nom': 'no label', 'latitude_mairie': 'hidden field', 'longitude_mairie': 'hidden field', });
 lyr_liste1_2.on('precompose', function(evt) {
     evt.context.globalCompositeOperation = 'normal';
 });
-
-console.log("Test sebastien ", layersList);
