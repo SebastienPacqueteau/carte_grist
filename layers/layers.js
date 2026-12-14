@@ -117,7 +117,7 @@ var json_liste2_1 = {
         },
         {
           "type":"Feature",
-          "properties":{"nom_standard":"Abbenans","reg_nom":"Bourgogne-Franche-Comté","dep_nom":"Doubs","epci_nom":"CC des Deux Vallées Vertes","latitude_mairie":47.5,"longitude_mairie":6.45},
+          "properties":{"nom_standard":"Abbenans","reg_nom":"Bourgogne-Franche-Comté","dep_nom":"Doubs","epci_nom":"CC des Deux Vallées Vertes","test":"bonjour c'est seb","latitude_mairie":47.5,"longitude_mairie":6.45},
           "geometry":{"type":"Point","coordinates":[6.45,47.5]}
         }
       ]
