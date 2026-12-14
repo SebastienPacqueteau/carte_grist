@@ -138,7 +138,7 @@ var lyr_fond_0 = new ol.layer.Vector({
                 style: style_fond_0,
                 popuplayertitle: 'fond',
                 interactive: true,
-                title: '<img src="styles/legend/fond_0.png" /> fond'
+                title: '<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://w3.org"><rect x="0.5" y="0.5" width="15" height="15" fill="#bebebe" stroke="#616161" stroke-width="1"/></svg> fond'
             });
 var format_liste2_1 = new ol.format.GeoJSON();
 var features_liste2_1 = format_liste2_1.readFeatures(json_liste2_1,
@@ -153,7 +153,7 @@ var lyr_liste2_1 = new ol.layer.Vector({
                 style: style_liste2_1,
                 popuplayertitle: 'liste 2',
                 interactive: true,
-                title: '<img src="styles/legend/liste2_1.png" /> liste 2'
+                title: '<svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://w3.org"><circle cx="6" cy="6" r="5.5" fill="#db1e2a" stroke="#821219" stroke-width="1"/></svg> liste 2'
             });
 var format_liste1_2 = new ol.format.GeoJSON();
 var features_liste1_2 = format_liste1_2.readFeatures(json_liste1_2,
@@ -168,7 +168,7 @@ var lyr_liste1_2 = new ol.layer.Vector({
                 style: style_liste1_2,
                 popuplayertitle: 'liste 1',
                 interactive: true,
-                title: '<img src="styles/legend/liste1_2.png" /> liste 1'
+                title: '<svg width="12" height="12" viewBox="0 0 12 12" xmlns="http://w3.org"><circle cx="6" cy="6" r="5.5" fill="#f3a6b2" stroke="#232323" stroke-width="1"/></svg> liste 1'
             });
 
 lyr_fond_0.setVisible(true);lyr_liste2_1.setVisible(true);lyr_liste1_2.setVisible(true);
