@@ -182,7 +182,7 @@ lyr_liste1_2.set('fieldAliases', {'nom_standard': 'nom_standard', 'reg_nom': 're
 lyr_fond_0.set('fieldImages', {'fid': 'TextEdit', 'ADMIN': 'TextEdit', 'NAME_FR': 'TextEdit', 'ADM0_A3': 'TextEdit', });
 lyr_liste2_1.set('fieldImages', {'nom_standard': 'TextEdit', 'reg_nom': 'TextEdit', 'dep_nom': 'TextEdit', 'epci_nom': 'TextEdit', 'latitude_mairie': 'TextEdit', 'longitude_mairie': 'TextEdit', });
 lyr_liste1_2.set('fieldImages', {'nom_standard': 'TextEdit', 'reg_nom': 'TextEdit', 'dep_nom': 'TextEdit', 'epci_nom': 'TextEdit', 'latitude_mairie': 'TextEdit', 'longitude_mairie': 'TextEdit', });
-lyr_fond_0.set('fieldLabels', {'fid': 'hidden field', 'ADMIN': 'hidden field', 'NAME_FR': 'header label - always visible', 'ADM0_A3': 'hidden field', });
+lyr_fond_0.set('fieldLabels', {'fid': 'hidden field', 'ADMIN': 'hidden field', 'NAME_FR': 'inline label - always visible', 'ADM0_A3': 'hidden field', });
 lyr_liste2_1.set('fieldLabels', {'nom_standard': 'inline label - always visible', 'reg_nom': 'no label', 'dep_nom': 'no label', 'epci_nom': 'no label', 'latitude_mairie': 'hidden field', 'longitude_mairie': 'hidden field', });
 lyr_liste1_2.set('fieldLabels', {'nom_standard': 'inline label - always visible', 'reg_nom': 'no label', 'dep_nom': 'no label', 'epci_nom': 'no label', 'latitude_mairie': 'hidden field', 'longitude_mairie': 'hidden field', });
 lyr_liste1_2.on('precompose', function(evt) {
